@@ -1,0 +1,42 @@
+name: vrlizate_retro
+description: Multi-console BYOR retro room runtime contracts (NES, GB, GBC, GBA),
+  12-bit gamepad mapper, SRAM save store, and 2.5D/3D arcade platformer engine for VRlizate.
+version: 1.0.0
+homepage: https://github.com/Open-Neom/vrlizate_retro
+repository: https://github.com/Open-Neom/vrlizate_retro
+issue_tracker: https://github.com/Open-Neom/vrlizate_retro/issues
+topics:
+  - vr
+  - retro
+  - games
+  - arcade
+  - flutter
+
+platforms:
+  android:
+  ios:
+  macos:
+  windows:
+  linux:
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  crypto: ^3.0.3
+  flutter:
+    sdk: flutter
+  flutter_scene: ^0.24.3
+  path_provider: ^2.1.4
+  vector_math: ^2.1.4
+  vrlizate_apps: ^1.0.0
+  vrlizate_joystick: ^1.0.0
+  vrlizate_scene: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
